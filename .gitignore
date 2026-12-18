@@ -1,0 +1,35 @@
+# 环境与密钥
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+
+# 临时实验区：只保留目录占位
+workspace/*
+!workspace/.gitkeep
+
+# 数据快照与导出（可能含敏感业务数据）
+*.dump
+*.sql.gz
+exports/
+config/local.*
+shared/ops/local/
+.codex/local/
+
+# 系统文件
+.DS_Store

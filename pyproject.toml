@@ -1,0 +1,20 @@
+[project]
+name = "enterprise-ai-lab"
+version = "0.1.0"
+description = "跨境女装企业 AI 业务研究、机会发现、能力沉淀与成果交付中心"
+requires-python = ">=3.11"
+dependencies = [
+    "PyYAML>=6.0",
+    "psycopg[binary]>=3.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.6"]
+
+[tool.pytest.ini_options]
+testpaths = ["evals/tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
